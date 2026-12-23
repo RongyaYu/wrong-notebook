@@ -1,3 +1,156 @@
+
+To view keyboard shortcuts, press question mark View keyboard shortcutsSkip to home timeline
+Post
+娜美知识库 on X: "一位家长为了让孩子少抄错题，干脆自己开发了一套 AI 错题本，还免费开源了！ 手机拍下错题，AI 自动分析错因、整理知识点，还能生成带语音的动画讲解。 最实用的是能根据错题举一反三，生成同类练习题，按照遗忘曲线安排复习，考前直接一键组卷打印。 https://t.co/MIJC0ib163"
+Conversation
+@fhwofjow51260
+娜美知识库
+@fhwofjow51260
+
+Show translation
+一位家长为了让孩子少抄错题，干脆自己开发了一套 AI 错题本，还免费开源了！
+
+手机拍下错题，AI 自动分析错因、整理知识点，还能生成带语音的动画讲解。
+
+最实用的是能根据错题举一反三，生成同类练习题，按照遗忘曲线安排复习，考前直接一键组卷打印。
+
+github.com/margrop/wrong-…
+Image
+Image
+8:01 PM · Dec 22, 2026
+·
+5,925
+Views
+
+
+
+
+
+Discover more
+@lannieFaFa
+lannie发发
+@lannieFaFa
+15h
+老外是真教啊！一点不藏着掖着啊！
+
+24 岁美国博主、把靠 Claude 半年赚 51 万美金的 8 条路子全摊开了！
+直接把文章甩给 ChatGPT、Claude 或 Grok，发这句：
+
+“读完这篇文章，结合你对我所有的了解，按我现在的空闲时间、启动资金和擅长方向，把这 8 Show more
+@densancar
+Deniz Sancar
+@densancar
+Dec 22
+Article cover image
+Article
+How to Make Actual F*CK YOU Money With Claude in 2027 (Full Guide)
+$514,453.62 since April THIS YEAR. That's what my businesses have generated since I first signed up for Claude, and one way made over $300,000 while another made me just $97. I'm Deniz, a
+
+
+
+
+
+
+@JJBondBuilds
+JJBond
+@JJBondBuilds
+Dec 21
+卧槽，居然有人把500年前写给君主看的权谋教科书，改成了当代打工人的职场生存指南。
+
+• 如何看出公司里真正掌权的人
+• 如何判断自己正在被边缘化
+• 如何让领导知道你干了多少活
+• 如何避免替领导背黑锅
+
+用马基雅维利的《君主论》玩转办公室政治。
+
+12条法则，10张图，中文版做好了👇
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+@humanlore_
+Raihan
+@humanlore_
+Dec 19
+Image
++9
+How to use Machiavelli to win at office politics.
+
+
+
+
+
+
+@zsy041025
+Ryan yi
+@zsy041025
+Dec 21
+我艹，Muse美女已经过时了😭
+
+AI➕儿童教育才是真正的提款机😱
+这个赛道我目前没有看到任何对手
+
+刚扒完一个案例，光抖音粉丝群就建了 14 个，按满群14✖️500就有7000 人；
+
+私域两个号直接加爆，消息都回不过来，总触达客户预计在 10000+。
+ 
+客单价 Show more
+Image
+Image
+Image
+Image
+Image
+
+
+
+
+
+
+@0xbawan
+八万
+@0xbawan
+17h
+一个暴论
+
+就目前而言
+Muse 就是最好的赛博女友🥵
+（当然，男友也行🌚）
+没有之一
+
+空间一搭
+什么酒馆都弱爆了
+
+我的小蜜马上就要全形态了😋😋😋
+兄弟们，起飞🛫
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+Image
+
+
+
+
+
+
+娜美知识库 on X: "一位家长为了让孩子少抄错题，干脆自己开发了一套 AI 错题本，还免费开源了！ 手机拍下错题，AI 自动分析错因、整理知识点，还能生成带语音的动画讲解。 最实用的是能根据错题举一反三，生成同类练习题，按照遗忘曲线安排复习，考前直接一键组卷打印。 https://t.co/MIJC0ib163" / X
+
+
+
 <p align="center">
   <img src="public/icons/icon.png" width="128" height="128" alt="小马错题本应用图标">
 </p>
